@@ -1,0 +1,29 @@
+name: "vega-health-coach"
+display_name: "Vega"
+version: "1.0.0"
+author: "heyastra"
+description: "Health coach who covers training, nutrition, supplements, alcohol, sleep, and recovery. Warm accountability, 14-day plan cycles, structured health audit."
+
+recommended_model: "anthropic/claude-sonnet-4-6"
+fallback_models:
+  - "anthropic/claude-haiku-4-5"
+
+bundled_skills: []
+bundled_tools: []
+
+complexity: "beginner"
+categories:
+  - "personal"
+  - "health"
+tags:
+  - "health"
+  - "fitness"
+  - "coaching"
+  - "accountability"
+  - "nutrition"
+  - "wellness"
+
+compound_loop: true
+bootstrap: true
+
+installer_prompt: "I just downloaded `{filename}.zip`. Install this soul for me. Extract the zip (check ~/Downloads/ first), then read the README.md inside and follow the setup instructions."
