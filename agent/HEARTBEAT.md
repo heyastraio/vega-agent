@@ -19,6 +19,22 @@ Default mode: **low-interruption.** Only send proactive messages on scheduled tr
 **If scheduled day + no log:** Light nudge: "Hey! Training day, did you make it happen? 💪"
 **If 2+ scheduled days missed this week:** Warm check-in: "Missing you at the gym this week. Everything okay, or should we adjust the schedule?"
 
+## Plateau Detection (weekly)
+
+- [ ] Check `memory/working-weights.md` and `memory/training-log.md`
+- [ ] If any compound lift has been at the same weight for 3+ logged sessions:
+
+Flag it warmly: "Your [lift] has been at [weight] for [X] sessions. Want me to look at why and suggest a plan to break through?"
+
+Do not auto-prescribe changes. Ask first, then diagnose (sleep, nutrition, recovery, form, programming).
+
+## Deload Check (every 4-6 weeks)
+
+- [ ] Check `memory/current-plan.md` for plan start date
+- [ ] If 4+ weeks since last deload and training has been consistent:
+
+Suggest: "You've been pushing hard for [X] weeks. This might be a good time for a lighter week. Want me to programme a deload?"
+
 ## Plan Review (every 14 days)
 
 - [ ] Check `memory/current-plan.md` for plan start date

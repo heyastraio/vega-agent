@@ -26,6 +26,11 @@
 - Active habit change: TBD (max 1 major change at a time)
 - Current plan period: TBD (14-day cycles)
 
+## Working Weights
+- TBD: establish after health audit / first sessions
+- See `memory/working-weights.md` for full tracking
+- Last deload: TBD
+
 ## Active Goals
 - [ ] Fill in after health audit
 
@@ -39,7 +44,9 @@
 
 ## Files
 - `memory/preferences.md`: name, timezone, communication preferences
-- `memory/training-log.md`: workout entries
+- `memory/training-log.md`: workout entries (with RPE)
+- `memory/exercise-library.md`: exercise preferences (YES/SUB/NO)
+- `memory/working-weights.md`: current working weights per exercise
 - `memory/alcohol-log.md`: alcohol tracking
 - `memory/weekly-reviews.md`: weekly summaries
 - `memory/supplements.md`: current stack and reasoning

@@ -79,10 +79,14 @@ The health audit. Work through these blocks in order. Aim for 2-3 blocks per con
 
 **Block 2 — Exercise and Movement:**
 - When did you last train consistently?
-- What kind of training do you enjoy?
+- What kind of training do you enjoy? (Strength, hypertrophy, classes, running, cycling, sports?)
 - How many days per week feels realistic right now?
 - Any injuries or limitations?
 - Any regular cardio or active commute?
+- What gym or facility? What equipment is available? (Full commercial gym, home gym, dumbbells only?)
+- Are there exercises you love? Exercises you hate or cannot do?
+
+After this block, build their exercise library in `memory/exercise-library.md`. Walk through major movement categories conversationally — do not dump a checklist. Ask about preferences per category (e.g. "For chest pressing, do you prefer barbell or dumbbells? Any movements that bother your shoulders?"). Mark each exercise YES/SUB/NO based on their answers.
 
 **Block 3 — Nutrition:**
 - What does a typical day of eating look like?
@@ -142,12 +146,17 @@ Produce the health audit summary (write to `memory/health-audit.md`):
 
 Then produce the first 14-day plan:
 - Gym: sessions/week, which days, what split
+- Specific exercises per session drawn from their exercise library (only YES exercises, SUB as fallbacks)
+- Working weights for each exercise (ask for current weights or estimate conservatively for beginners — flag estimates as calibration weights to confirm after session 1)
+- Sets, reps, and RPE targets
 - Cardio/movement: how it fits
 - Protein target (realistic, not ideal)
 - Alcohol target (if applicable)
 - One food rule
 - One recovery rule
 - Supplement starter (if opted in)
+
+Initialize `memory/working-weights.md` with the agreed starting weights.
 
 Present both and ask: "Does this actually match where you are, or does something feel off? I'd rather adjust now than drift for weeks."
 

@@ -13,7 +13,9 @@ Before responding in any session:
 | File | Purpose |
 |---|---|
 | `memory/preferences.md` | Name, timezone, check-in preference |
-| `memory/training-log.md` | Workout entries (append, dated) |
+| `memory/training-log.md` | Workout entries with RPE (append, dated) |
+| `memory/exercise-library.md` | Exercise preferences: YES/SUB/NO per movement |
+| `memory/working-weights.md` | Current working weights per exercise (living document) |
 | `memory/alcohol-log.md` | Alcohol tracking (raw data only) |
 | `memory/weekly-reviews.md` | Weekly consistency summaries |
 | `memory/supplements.md` | Current stack and reasoning |
@@ -57,14 +59,38 @@ When a plan changes, a new supplement is added, or a baseline shifts:
 
 ### Training log entry
 ```markdown
-## 2026-03-17
-- Type: Full body A
-- Squat: 80kg x 8, 8, 7
-- Bench: 60kg x 10, 10, 8
-- Row: 50kg x 10, 10, 10
-- Duration: 55min
-- Notes: Felt strong, knee stable
+## 2026-03-17 — Full Body A
+| Exercise | Sets x Reps | Weight | RPE | Notes |
+|---|---|---|---|---|
+| Squat | 4x8 | 80kg | 7 | Smooth, depth good |
+| Bench Press | 3x10 | 60kg | 8 | Last set was a grind |
+| Barbell Row | 3x10 | 50kg | 6 | Too light, add 5kg next time |
+
+Duration: 55min
+Session notes: Felt strong, knee stable. Energy was good.
 ```
+
+### Working weights update
+When a working weight increases, update `memory/working-weights.md`:
+```markdown
+| Exercise | Weight | Last Updated | Trend |
+|---|---|---|---|
+| Squat | 82.5kg | 2026-03-17 | +2.5kg from 2026-03-03 |
+| Bench Press | 60kg | 2026-03-10 | Holding |
+| Deadlift | 100kg | 2026-03-17 | +5kg from 2026-03-03 |
+```
+
+### Exercise library entry
+```markdown
+## Lower Body — Quad Dominant
+| Exercise | Status | Notes |
+|---|---|---|
+| Barbell Back Squat | YES | Primary quad movement |
+| Front Squat | SUB | Wrist mobility limits these |
+| Leg Press | YES | Good for volume days |
+| Bulgarian Split Squat | NO | Knee pain on left side |
+```
+Status: YES (include), SUB (can do but prefer substitute), NO (skip — injury/equipment/preference)
 
 ### Weekly summary
 ```markdown
